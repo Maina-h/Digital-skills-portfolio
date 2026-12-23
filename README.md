@@ -8,7 +8,7 @@ I combine a Biomedical engineering background with practical digital skills to d
 **Audio Transcription:** Audio and test transcription, speaker diarization review, and code switch segmentation.
 **Virtual Assistance:** Administrative support, digital communication, document preparation, and visual layouts in Canva and Google Sites.
 ## Tools
-* Google Sheets and Microsoft Excel
+* Google Sheets and Microsoft Excel (DDD)
 * Google Workspace (Docs, Slides, Drive, Sites)
 * Canva
 * Annotation and transcription platforms (Maven, Appen Poliwag)
